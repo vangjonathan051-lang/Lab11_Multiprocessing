@@ -1,11 +1,10 @@
-/// 
-//  jpegrw.c
-//  Based on example code found here:
-//  https://www.tspi.at/2020/03/20/libjpegexample.html
-//
-//  Minor changes made to some types.
-//  Compile with -ljpeg
-///
+/**
+* jpegrw.c
+*  Description: Provides functions for reading and writing JPEG images using the libjpeg library.
+*  Author: Jonathan Vang
+*  Date: 11/12/2026
+* Compile with -ljpeg
+*/
 #include <stdlib.h>
 #include <stdio.h>
 #include <jpeglib.h>    

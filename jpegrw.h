@@ -1,3 +1,10 @@
+/**
+* jpegrw.h
+*  Description: Provides functions for reading and writing JPEG images using the libjpeg library.
+*  Author: Jonathan Vang
+*  Date: 11/12/2026
+* Compile with -ljpeg
+*/
 #ifndef JPEGRW_H
 #define JPEGRW_H
 // a struct to represent a raw image
